@@ -24,20 +24,18 @@ A simple full-stack AI application where users can enter a prompt and get an AI-
 
 ## 📁 Project Structure
 
-```
 ai-flow-project/
 │
 ├── backend/
-│   ├── models/
-│   ├── routes/
-│   ├── server.js
-│   └── .env
+│ ├── models/
+│ ├── routes/
+│ ├── server.js
+│ └── .env
 │
 ├── frontend/
-│   ├── src/
-│   ├── App.js
-│   └── components/
-```
+│ ├── src/
+│ ├── App.js
+│ └── components/
 
 ---
 
@@ -45,42 +43,32 @@ ai-flow-project/
 
 ### 1️⃣ Clone the repository
 
-```
 git clone https://github.com/your-username/ai-flow-project.git
 cd ai-flow-project
-```
 
 ---
 
 ### 2️⃣ Backend Setup
 
-```
 cd backend
 npm install
-```
 
 Create `.env` file:
 
-```
 MONGO_URI=your_mongodb_uri
 OPENROUTER_API_KEY=your_api_key
-```
 
 Run server:
 
-```
 node server.js
-```
 
 ---
 
 ### 3️⃣ Frontend Setup
 
-```
 cd frontend
 npm install
 npm start
-```
 
 ---
 
